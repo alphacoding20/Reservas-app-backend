@@ -1,15 +1,15 @@
 # CanchaYa — Backend de Reservas de Espacios Deportivos
 
-Sistema distribuido para la gestión y reserva de escenarios deportivos en el municipio de Fusagasugá, construido bajo una arquitectura de microservicios y principios de **Clean Architecture**.
+Sistema distribuido para la gestión y reserva de escenarios deportivos en el municipio de Fusagasugá, construido bajo una arquitectura de microservicios y principios de Clean Architecture.
 
 > **Demo desplegada:** [https://mi-canchaya.onrender.com/app](https://mi-canchaya.onrender.com/app)  
-> *Nota: El backend está alojado en infraestructura gratuita de Render, por lo que la primera petición tras un periodo de inactividad puede tardar ~40 segundos mientras despiertan los contenedores (cold start).*
+> *Nota: El backend está alojado en infraestructura gratuita de Render, por lo que la primera petición tras un periodo de inactividad puede tardar ~40 segundos mientras despiertan los contenedores.*
 
 ---
 
 ## Arquitectura y Microservicios
 
-El repositorio está organizado como un monorepo con cuatro servicios independientes que se comunican vía **HTTP/REST**:
+El repositorio está organizado como un monorepo con cuatro servicios independientes que se comunican vía HTTP/REST:
 
 | Servicio | Carpeta | Responsabilidad principal |
 | :--- | :--- | :--- |
@@ -37,7 +37,7 @@ El repositorio está organizado como un monorepo con cuatro servicios independie
 
 ## Mi Rol y Aportes Principales
 
-* **Desarrollo del microservicio de reservas (`reservas-service`):** Implementación completa siguiendo Clean Architecture para desacoplar las reglas de dominio de los frameworks y la persistencia[cite: 14].
+* **Desarrollo del microservicio de reservas (`reservas-service`):** Implementación completa siguiendo Clean Architecture para desacoplar las reglas de dominio de los frameworks y la persistencia.
 * **Diseño de datos:** Colaboración en el modelado relacional y validación de disponibilidad entre servicios.
 * **Pruebas y calidad de código:** Desarrollo de pruebas unitarias con JUnit 5 y Mockito, verificación de cobertura con JaCoCo, pruebas funcionales en Postman y pruebas de carga y estrés.
 * **Despliegue:** Contenerización con Docker y configuración de despliegue continuo en Render.
@@ -46,7 +46,7 @@ El repositorio está organizado como un monorepo con cuatro servicios independie
 
 ## Ejecución Local
 
-Cada microservicio cuenta con su propio `Dockerfile` y configuración independiente de Spring Boot. Para levantar cualquiera de los servicios localmente:
+Cada microservicio cuenta con su propio Dockerfile y configuración independiente de Spring Boot. Para levantar cualquiera de los servicios localmente:
 
 1. Clona el repositorio:
    ```bash
